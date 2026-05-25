@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+:root {
+  --color-black: #000000;
+  --color-white: #FFFFFF;
+  --border-width: 1px;
+  --border-style: solid;
+  --border-color: var(--color-black);
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 2rem;
+  --spacing-xl: 4rem;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: var(--font-serif);
+  }
+  
+  body {
+    background-color: var(--color-white);
+    color: var(--color-black);
+    font-family: var(--font-serif);
+  }
+}
+
+@layer components {
+  .btn {
+    border: var(--border-width) var(--border-style) var(--border-color);
+    background-color: var(--color-white);
+    color: var(--color-black);
+    padding: var(--spacing-sm) var(--spacing-md);
+    font-family: var(--font-serif);
+    border-radius: 0;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+  
+  .btn:hover {
+    background-color: var(--color-black);
+    color: var(--color-white);
+  }
+  
+  .card {
+    border: var(--border-width) var(--border-style) var(--border-color);
+    background-color: var(--color-white);
+    border-radius: 0;
+    padding: var(--spacing-md);
+  }
+  
+  .input {
+    border: var(--border-width) var(--border-style) var(--border-color);
+    background-color: var(--color-white);
+    color: var(--color-black);
+    padding: var(--spacing-sm);
+    font-family: var(--font-serif);
+    border-radius: 0;
+    width: 100%;
+  }
+  
+  .input:focus {
+    outline: none;
+    border-width: 2px;
+  }
+}
